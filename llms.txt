@@ -1,0 +1,84 @@
+# Cómo funciona un telco
+
+> Curso visual e interactivo sobre cómo funciona la tecnología de un operador de telecomunicaciones, de las redes a la cadena de valor.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/telco/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/telco/curso-completo.md
+
+## Parte 1 · Las bases: cómo se hablan las máquinas
+
+- [01. El viaje de un clic](https://aaramirez.github.io/telco/01-el-viaje-de-un-clic.md)
+- [02. Señales, bits y medios](https://aaramirez.github.io/telco/02-senales-bits-y-medios.md)
+- [03. Capas](https://aaramirez.github.io/telco/03-capas.md)
+- [04. Ethernet y switching](https://aaramirez.github.io/telco/04-ethernet-y-switching.md)
+- [05. IP](https://aaramirez.github.io/telco/05-ip.md)
+- [06. Routing](https://aaramirez.github.io/telco/06-routing.md)
+- [07. Transporte](https://aaramirez.github.io/telco/07-transporte.md)
+- [08. Los servicios invisibles](https://aaramirez.github.io/telco/08-los-servicios-invisibles.md)
+- [09. La web y las APIs](https://aaramirez.github.io/telco/09-la-web-y-las-apis.md)
+- [10. Correo, archivos y acceso remoto](https://aaramirez.github.io/telco/10-correo-archivos-y-acceso-remoto.md)
+- [11. Dónde viven las aplicaciones](https://aaramirez.github.io/telco/11-donde-viven-las-aplicaciones.md)
+- [12. Ciberseguridad básica](https://aaramirez.github.io/telco/12-ciberseguridad-basica.md)
+- [13. Manos a la obra](https://aaramirez.github.io/telco/13-manos-a-la-obra.md)
+
+## Parte 2 · La red de un telco
+
+- [14. Anatomía de una red de operador](https://aaramirez.github.io/telco/14-anatomia-de-una-red-de-operador.md)
+- [15. Energía y respaldo](https://aaramirez.github.io/telco/15-energia-y-respaldo.md)
+- [16. Tecnologías de acceso](https://aaramirez.github.io/telco/16-tecnologias-de-acceso.md)
+- [17. La fibra y la red de distribución óptica](https://aaramirez.github.io/telco/17-la-fibra-y-la-red-de-distribucion-optica.md)
+- [18. La PON por dentro](https://aaramirez.github.io/telco/18-la-pon-por-dentro.md)
+- [19. De la casa al core](https://aaramirez.github.io/telco/19-de-la-casa-al-core.md)
+- [20. AAA y RADIUS](https://aaramirez.github.io/telco/20-aaa-y-radius.md)
+- [21. El core del operador](https://aaramirez.github.io/telco/21-el-core-del-operador.md)
+- [22. Voz sobre IP](https://aaramirez.github.io/telco/22-voz-sobre-ip.md)
+- [23. Televisión por IP](https://aaramirez.github.io/telco/23-television-por-ip.md)
+- [24. La red móvil](https://aaramirez.github.io/telco/24-la-red-movil.md)
+- [25. El Wi-Fi de la casa](https://aaramirez.github.io/telco/25-el-wi-fi-de-la-casa.md)
+- [26. Calidad de servicio](https://aaramirez.github.io/telco/26-calidad-de-servicio.md)
+
+## Parte 3 · Gestionar la red
+
+- [27. Gestión de red](https://aaramirez.github.io/telco/27-gestion-de-red.md)
+- [28. Gestionar el equipo en casa del cliente](https://aaramirez.github.io/telco/28-gestionar-el-equipo-en-casa-del-cliente.md)
+- [29. Las plataformas de gestión en la práctica](https://aaramirez.github.io/telco/29-las-plataformas-de-gestion-en-la-practica.md)
+- [30. Automatización de red](https://aaramirez.github.io/telco/30-automatizacion-de-red.md)
+- [31. El NOC](https://aaramirez.github.io/telco/31-el-noc.md)
+- [32. Seguridad en un telco](https://aaramirez.github.io/telco/32-seguridad-en-un-telco.md)
+
+## Parte 4 · Los sistemas del negocio
+
+- [33. OSS y BSS](https://aaramirez.github.io/telco/33-oss-y-bss.md)
+- [34. BSS](https://aaramirez.github.io/telco/34-bss.md)
+- [35. Atención al cliente](https://aaramirez.github.io/telco/35-atencion-al-cliente.md)
+- [36. OSS](https://aaramirez.github.io/telco/36-oss.md)
+- [37. La planta en el mapa](https://aaramirez.github.io/telco/37-la-planta-en-el-mapa.md)
+- [38. El orquestador](https://aaramirez.github.io/telco/38-el-orquestador.md)
+
+## Parte 5 · Todo junto: procesos de punta a punta
+
+- [39. Construir la red](https://aaramirez.github.io/telco/39-construir-la-red.md)
+- [40. Una instalación sin tocar nada](https://aaramirez.github.io/telco/40-una-instalacion-sin-tocar-nada.md)
+- [41. Autogestión del Wi-Fi y actualizaciones de firmware](https://aaramirez.github.io/telco/41-autogestion-del-wi-fi-y-actualizaciones-de-firmware.md)
+- [42. «No tengo Internet»](https://aaramirez.github.io/telco/42-no-tengo-internet.md)
+- [43. Cambio de plan](https://aaramirez.github.io/telco/43-cambio-de-plan.md)
+- [44. Corte y reconexión](https://aaramirez.github.io/telco/44-corte-y-reconexion.md)
+- [45. Cuando se corta la fibra](https://aaramirez.github.io/telco/45-cuando-se-corta-la-fibra.md)
+
+## Parte 6 · La cadena de valor
+
+- [46. Cómo gana dinero un telco](https://aaramirez.github.io/telco/46-como-gana-dinero-un-telco.md)
+- [47. Regulación](https://aaramirez.github.io/telco/47-regulacion.md)
+- [48. La cadena de valor de punta a punta](https://aaramirez.github.io/telco/48-la-cadena-de-valor-de-punta-a-punta.md)
+- [49. Hacia dónde va](https://aaramirez.github.io/telco/49-hacia-donde-va.md)
+
+## Apéndices
+
+- [A. Glosario](https://aaramirez.github.io/telco/apendice-a-glosario.md)
+- [B. Fichas de protocolos](https://aaramirez.github.io/telco/apendice-b-fichas-de-protocolos.md)
+- [C. Respuestas de «Pruébate»](https://aaramirez.github.io/telco/apendice-c-respuestas.md)
+- [D. Para seguir aprendiendo](https://aaramirez.github.io/telco/apendice-d-para-seguir-aprendiendo.md)
+- [E. Mapa de herramientas](https://aaramirez.github.io/telco/apendice-e-mapa-de-herramientas.md)
+- [F. Ruta de estudio sugerida](https://aaramirez.github.io/telco/apendice-f-ruta-de-estudio.md)
+- [G. Direccionamiento IP paso a paso](https://aaramirez.github.io/telco/apendice-g-direccionamiento-ip.md)
